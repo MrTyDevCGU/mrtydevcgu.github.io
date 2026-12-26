@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alexander Andres Michea Alfaro</title>
+<meta name="description" content="Poster and live demo of Flatmate, Team 08, Generative Artificial Intelligence, Fall 2026.">
+<style>
+  :root { --ink: #0f2d52; --soft: #50627a; --line: #d9e2ec; --teal: #0f766e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f7f9fc; color: var(--ink); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 56px 20px 72px; }
+  h1 { margin: 0; font-size: clamp(1.75rem, 5vw, 2.6rem); line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; }
+  .sub { margin: 10px 0 0; color: var(--soft); }
+  .grid { display: grid; grid-template-columns: 5fr 6fr; gap: 40px; margin-top: 40px; align-items: start; }
+  h2 { margin: 0 0 12px; font-size: 1.2rem; }
+  h2 + p { margin: 0 0 16px; }
+  img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+  a { color: var(--teal); }
+  .button { display: inline-block; margin-top: 18px; padding: 12px 22px; border-radius: 10px; background: var(--teal); color: #fff; font-weight: 600; text-decoration: none; }
+  .button:hover { background: #0b5d56; }
+  a:focus-visible { outline: 3px solid #f59e0b; outline-offset: 3px; border-radius: 12px; }
+  .team { margin-top: 20px; color: var(--soft); }
+  @media (max-width: 760px) { main { padding-top: 32px; } .grid { grid-template-columns: 1fr; gap: 36px; margin-top: 28px; } .demo { order: -1; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Alexander Andres Michea Alfaro</h1>
+  <p class="sub">Chang Gung University · Generative Artificial Intelligence, Fall 2026 · Team 08</p>
+  <div class="grid">
+    <section>
+      <h2>Poster</h2>
+      <a href="poster.jpg"><img src="poster.jpg" width="1024" height="1536" alt="The Flatmate poster, with a QR code that opens the live demo"></a>
+    </section>
+    <section class="demo">
+      <h2>Demo</h2>
+      <p>Flatmate finds rooms in Taipei and matches people who can live together.</p>
+      <a href="https://flatmate.46-250-252-8.sslip.io/en"><img src="demo.jpg" width="1500" height="842" alt="The Flatmate home page, with a search box and three rooms in Taipei"></a>
+      <a class="button" href="https://flatmate.46-250-252-8.sslip.io/en">Open the live demo</a>
+      <p class="team">Team 08: Jona Hallbaur, Alexander Andres Michea Alfaro and Soham Gupta.</p>
+    </section>
+  </div>
+</main>
+</body>
+</html>
